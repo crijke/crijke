@@ -1,6 +1,6 @@
 ## Hi there, I'm Christian 👋
 
-I build web frontends, full stack web applications and the platforms underneath them: React and TypeScript, micro-frontends, design systems. Currently I'm very interested in how to build software with AI agents in a way that is reproducible and reviewable and how much of the process can be automated while staying in control.
+I build web frontends, full stack web applications and platforms with React and TypeScript. 
 
 ## Currently
  
@@ -18,7 +18,7 @@ We recently launched a Svelte rewrite of the frontend on our main site and a mod
 
 ## My Work
  
-20 years, from Java payment systems to frontend platform architecture. Most recently I was working with the frontend platform team at Lexware Office: design system, migration to a Module Federation micro-frontend architecture. I also contributed bug fixes to [module-federation/vite](https://github.com/module-federation/vite). 
+20 years, from Java payment systems to full-stack web applications. Most recently I was working with the frontend platform team at Lexware Office: design system, migration to a Module Federation micro-frontend architecture. I also contributed bug fixes to [module-federation/vite](https://github.com/module-federation/vite). 
  
 ## Tools I reach for
  
