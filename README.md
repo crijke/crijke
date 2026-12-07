@@ -1,6 +1,6 @@
 ## Hi there, I'm Christian 👋
 
-I build web frontends, full stack web applications and platforms with React and TypeScript. 
+I build web frontends, full stack web applications and platforms, mostly with TypeScript, node.js and React. 
 
 ## Currently
  
